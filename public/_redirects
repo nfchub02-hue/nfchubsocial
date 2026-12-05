@@ -1,0 +1,3 @@
+/nfc /index.html 200
+/nfc/* /index.html 200
+/api/* /.netlify/functions/:splat 200
